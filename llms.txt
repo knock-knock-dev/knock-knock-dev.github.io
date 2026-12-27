@@ -1,0 +1,59 @@
+# Developer
+
+> Developer in Germany. Games, desktop tools and automation with C#, Unity and Python.
+
+## Games
+
+- [The Knock](https://knock-knock-dev.github.io/games/the-knock): First-person horror game for Windows. My diploma project.
+- [Do You Remember Me?](https://knock-knock-dev.github.io/games/do-you-remember-me): Psychological horror inside a fake computer, with six endings.
+- [Slimy Way to the Top](https://knock-knock-dev.github.io/games/slimy-way-to-the-top): A slime climbs generated platforms, on Windows and Android.
+- [Classic Snake](https://knock-knock-dev.github.io/games/classic-snake): The classic arcade game in Python and Pygame.
+
+## Software
+
+- [Inkshift](https://knock-knock-dev.github.io/software/inkshift): Windows app that translates comic pages without sending them online.
+- [School puzzle app](https://knock-knock-dev.github.io/software/school-puzzle): Android puzzle made for a school: sliced images, drag and drop, a timer.
+- [This website](https://knock-knock-dev.github.io/software/this-website): Portfolio with a live 3D scene and a search that forgives typos.
+- [Animation studio](https://knock-knock-dev.github.io/software/animation-studio): Story episodes animated in Blender from reusable scripts.
+
+## Skills
+
+- [C#](https://knock-knock-dev.github.io/skills/csharp): My main language, for games and servers.
+- [Unity](https://knock-knock-dev.github.io/skills/unity): Finished 2D and 3D games for Windows and Android.
+- [Python](https://knock-knock-dev.github.io/skills/python): For coursework, desktop tools and animation scripts.
+- [Web development](https://knock-knock-dev.github.io/skills/web): React and TypeScript in front, ASP.NET Core behind.
+- [Interfaces](https://knock-knock-dev.github.io/skills/interfaces): Menus, drag and drop, and layouts that fit any screen.
+- [Building with AI](https://knock-knock-dev.github.io/skills/building-with-ai): I set the direction and check the result.
+- [TypeScript](https://knock-knock-dev.github.io/skills/typescript): TypeScript and JavaScript for everything that moves on a page.
+- [React](https://knock-knock-dev.github.io/skills/react): Pages built from small parts that can be used again.
+- [HTML and CSS](https://knock-knock-dev.github.io/skills/html-css): Pages that work on phones, with a keyboard and with a screen reader. Also with Tailwind.
+- [Three.js](https://knock-knock-dev.github.io/skills/threejs): Live 3D scenes in the browser, like the one next to this text.
+- [ASP.NET Core](https://knock-knock-dev.github.io/skills/aspnet-core): Web servers in C#, with tests and protection against floods of requests.
+- [REST APIs](https://knock-knock-dev.github.io/skills/rest-apis): The connection between a page and its server.
+- [SQL](https://knock-knock-dev.github.io/skills/sql): Databases, from the design of the tables to search in SQLite.
+- [Pygame](https://knock-knock-dev.github.io/skills/pygame): A game in plain Python, without an engine.
+- [Blender](https://knock-knock-dev.github.io/skills/blender): Animated scenes built and moved by Python scripts.
+- [Git and GitHub](https://knock-knock-dev.github.io/skills/git): Every change recorded, so nothing gets lost.
+- [Android](https://knock-knock-dev.github.io/skills/android): Finished apps for phones, made with touch in mind.
+- [Windows apps](https://knock-knock-dev.github.io/skills/windows-apps): Programs people can install and use without setting anything up.
+- [AI models](https://knock-knock-dev.github.io/skills/ai-models): Models that run on your own computer, and the methods behind them.
+- [Object-oriented programming](https://knock-knock-dev.github.io/skills/oop): Code split into parts with one clear job each.
+- [Algorithms](https://knock-knock-dev.github.io/skills/algorithms): Data structures and algorithms, like the typo-proof search on this site.
+- [Data mining](https://knock-knock-dev.github.io/skills/data-mining): Finding patterns in data. One of my best subjects, with 90 out of 100.
+- [Operating systems](https://knock-knock-dev.github.io/skills/operating-systems): How a computer runs programs. My best technical subject, with 93 out of 100.
+- [Networks](https://knock-knock-dev.github.io/skills/networks): How computers find each other and exchange data.
+- [Cloud technologies](https://knock-knock-dev.github.io/skills/cloud): Running software on other people’s servers. 90 out of 100 at university.
+- [Distributed systems](https://knock-knock-dev.github.io/skills/distributed-systems): Splitting work between processors and computers.
+- [Secure software](https://knock-knock-dev.github.io/skills/secure-software): Building programs with attackers in mind.
+- [Project management](https://knock-knock-dev.github.io/skills/project-management): Planning IT projects from the idea to the handover.
+
+## Background
+
+- [Availability](https://knock-knock-dev.github.io/background/availability): Full-time, based in Germany, with a flexible start date.
+- [Languages](https://knock-knock-dev.github.io/background/languages): English at C2, Ukrainian and Russian. German in progress.
+- [Bachelor’s degree](https://knock-knock-dev.github.io/background/degree): Information Systems and Technologies, 2020 to 2024.
+- [AI infrastructure](https://knock-knock-dev.github.io/background/ai-infrastructure): What I’m learning next: running AI systems.
+
+## Contact
+
+- [Contact](https://knock-knock-dev.github.io/contact)

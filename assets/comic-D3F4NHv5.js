@@ -1,4 +1,4 @@
-import{Bn as e,Q as t,R as n,_n as r,gt as i,tt as a}from"./shared.glsl-IfMC1Lca.js";import{a as o,l as s,n as c}from"./world-e_aKbqNP.js";var l=[.004,.004,.49,.996],u=[.51,.004,.996,.996],d=1.86,f=.71,p=6.5;async function m(m){let h=await s(m[1]??m[0]),g={uMap:{value:h},uJapanese:{value:new e(...l)},uEnglish:{value:new e(...u)},uLine:{value:0},uIsEnglish:{value:0}},_=new r({uniforms:g,side:2,vertexShader:`
+import{Bn as e,Q as t,R as n,_n as r,gt as i,tt as a}from"./shared.glsl-IfMC1Lca.js";import{a as o,l as s,n as c}from"./world-BjA0nPk1.js";var l=[.004,.004,.49,.996],u=[.51,.004,.996,.996],d=1.86,f=.71,p=6.5;async function m(m){let h=await s(m[1]??m[0]),g={uMap:{value:h},uJapanese:{value:new e(...l)},uEnglish:{value:new e(...u)},uLine:{value:0},uIsEnglish:{value:0}},_=new r({uniforms:g,side:2,vertexShader:`
       varying vec2 vUv;
       varying float vHeight;
       void main() {
